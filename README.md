@@ -22,7 +22,7 @@ Path:
 ```text
 Create -> Scripting -> Static Data SO
 ```
-This creates a new C### script that already inherits from `StaticDataSO`.
+This creates a new C# script that already inherits from `StaticDataSO`.
 Generated template example:
 ```csharp
 using QuietNoize.SimpleSOStaticAccess;
@@ -65,7 +65,7 @@ That means:
 `StaticDataGenerator.SyncConstants(StaticDataSO so)` performs the generation process.
 The method:
 1. reads serialized fields from the asset;
-2. generates C### code;
+2. generates C# code;
 3. saves the generated `.cs` file;
 4. refreshes Unity through `AssetDatabase.Refresh()`.
 The generated code contains static properties with values copied from the asset.
